@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to right, #ff758c, #ff7eb3);
+        color: white;
+        text-align: center;
+    }
+
+    .container {
+        margin-top: 100px;
+    }
+
+    input {
+        padding: 10px;
+        font-size: 16px;
+        border-radius: 20px;
+        border: none;
+        text-align: center;
+    }
+
+    button {
+        padding: 12px 20px;
+        font-size: 16px;
+        background: white;
+        color: #ff4d6d;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+    #mainContent {
+        display: none;
+        margin-top: 30px;
+    }
+
+    video {
+        width: 80%;
+        max-width: 500px;
+        border-radius: 15px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🔐 Enter Secret Password</h1>
+    <p>Hint: Your special nickname 💕</p>
+
+    <input type="password" id="password" placeholder="Enter password">
+    <br>
+    <button onclick="checkPassword()">Unlock ❤️</button>
+
+    <!-- Hidden Content -->
+    <div id="mainContent">
+        <h1>🎉 Happy Birthday cutiee ❤️</h1>
+
+        <p>
+            You are the most beautiful part of my life ❤️<br><br>
+            Every moment with you feels magical ✨<br><br>
+            Thank you for being mine 💕<br><br>
+            I love you forever  💖
+        </p>
+
+        <button onclick="playMusic()">I’ve read it ❤️</button>
+        <video controls>
+            <source src="birthday special.mp4" type="video/mp4">
+        </video>
+    </div>
+
+</div>
+<!-- Background Music -->
+<audio id="bgMusic">
+    <source src="c:\Users\yadu0\Downloads\happy_birthday.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function checkPassword() {
+    var pass = document.getElementById("password").value;
+
+    if (pass === "MOTKI") {
+        document.getElementById("mainContent").style.display = "block";
+    } else {
+        alert("Wrong password 😢 Try again!");
+    }
+}
+
+function playMusic() {
+    document.getElementById("bgMusic").play();
+}
+</script>
+
+</body>
+</html>
